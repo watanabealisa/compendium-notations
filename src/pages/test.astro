@@ -110,7 +110,9 @@ import Prose from "@components/common/Prose.astro";
     letter-spacing: -0.01em;
     line-height: 1.4;
   }
-.section-heading:first-child に margin-top: 0;{
+.section-heading:first-child,
+  section:first-child .section-heading {
+    margin-top: 0;
   }
   .track {
     margin-bottom: 4.5rem;
