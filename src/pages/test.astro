@@ -4,8 +4,10 @@ import Prose from "@components/common/Prose.astro";
 ---
 
 <BaseLayout title="Compendium Notations - Test">
+  <Prose>
+    <section id="about">
+      <p class="section-heading">Compendium Notations</p>
       <p>
-        ## Compendium Notations<br />
         総集された記譜・記録集
       </p>
       <p>
@@ -13,33 +15,32 @@ import Prose from "@components/common/Prose.astro";
         楽曲を数曲アップロード（厳密にはリリース）する予定があるので<br />
         GitHubというWeb開発プラットフォームをサイト&amp;ブログ化しました
       </p>
-A collected compilation of notations and records
+      <p>
+        A collected compilation of notations and records
+      </p>
+      <p>
+        This is a site to casually store a few works and thoughts.<br />
+        Since I plan to upload (strictly speaking, release) several music tracks,<br />
+        I turned a web development platform called GitHub into a website and blog.
+      </p>
 
-This is a site to casually store a few works and thoughts.
-Since I plan to upload (strictly speaking, release) several music tracks,
-I turned a web development platform called GitHub into a website and blog.
-
-
-      
-## KKKK
+      <p class="section-heading">KKKK</p>
       <p>
         ジャズの文脈でクラシックを、クラシックの文脈でジャズを語る音楽を研究しています<br />
         時々ポップミュージックを制作しています
       </p>
-
       <p>| 編曲家 | 声楽家(ソプラノ) | トラックメイカー | ジャズ音楽理論 | ゴーストライター | 吉本興業 |</p>
-
-I research music that speaks of classical in the context of jazz, and jazz in the context of classical.
-Occasionally, I produce pop music.
-
-| Arranger | Vocalist (Soprano) | Trackmaker | Jazz Music Theory | Ghostwriter | Yoshimoto Kogyo
-
+      <p>
+        I research music that speaks of classical in the context of jazz, and jazz in the context of classical.<br />
+        Occasionally, I produce pop music.
+      </p>
+      <p>| Arranger | Vocalist (Soprano) | Trackmaker | Jazz Music Theory | Ghostwriter | Yoshimoto Kogyo |</p>
     </section>
 
     <hr />
 
     <section id="oeuvre">
-      <h2>Oeuvre</h2>
+      <p class="section-heading">Oeuvre</p>
 
       <div class="not-prose">
         <article class="track">
@@ -95,6 +96,14 @@ Occasionally, I produce pop music.
   section {
     scroll-margin-top: 2rem;
   }
+  .section-heading,
+  .track h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 2.25rem 0 0.5rem 0;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+  }
   .track {
     margin-bottom: 4.5rem;
     padding-bottom: 3.5rem;
@@ -104,10 +113,7 @@ Occasionally, I produce pop music.
     border-bottom: none;
   }
   .track h3 {
-    font-size: 1.15rem;
-    font-weight: 600;
     margin: 0 0 0.25rem 0;
-    letter-spacing: -0.01em;
   }
   .meta {
     font-size: 0.875rem;
