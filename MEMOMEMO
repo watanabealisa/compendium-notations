@@ -1,0 +1,20 @@
+src/pages/missives/index.astro
+タイトルとかフォントとか？
+
+src/pages/oeuvre/index.astro
+oeuvreに書かれる内容の作品データとか編集画面
+
+src/content/pages
+home.mdx　home画面の内容編集
+about.mdx　about画面の内容編集
+
+
+src/content/missivesみっしぶフォルダブログ本文のリンク
+Ruins Where Quintessence Remains.mdx
+sequence diagram dots.mdx
+
+src/components/layout/Sidebar.astro
+
+sidey.config.ts
+サイドバー編集画面
+左側のメニュー項目（Home / Oeuvre / Missives / About）の本体です。
