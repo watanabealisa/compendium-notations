@@ -14,9 +14,9 @@ const isActive = (href: string) =>
   href === "/" ? currentPath === "/" : currentPath.startsWith(href)
 ---
 
-<aside class="">
+<aside class="md:sticky md:top-16 md:self-start">
   <nav
-    class="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-border/50 py-4 md:mt-16 md:h-fit md:flex-col md:items-end md:gap-y-3 md:border-r md:border-b-0 md:py-0 md:pr-8"
+    class="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-border/50 py-4 md:mt-0 md:h-fit md:flex-col md:items-end md:gap-y-3 md:border-r md:border-b-0 md:py-0 md:pr-8"
   >
     {
       navMenu.map((nav) => (
@@ -47,12 +47,5 @@ const isActive = (href: string) =>
     >
       Built on Astro Sidey
     </a>
-  </nav>
-</aside>
-<aside class="md:sticky md:top-16 md:self-start">
-  <nav
-    class="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-border/50 py-4 md:mt-0 md:h-fit md:flex-col md:items-end md:gap-y-3 md:border-r md:border-b-0 md:py-0 md:pr-8"
-  >
-    ...
   </nav>
 </aside>
