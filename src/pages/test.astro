@@ -1,22 +1,164 @@
-
 ---
-import BaseLayout from "@layouts/BaseLayout.astro"
-import Prose from "@components/common/Prose.astro"
-import MissiveCard from "@components/section/missives/MissiveCard.astro"
-import { getMissives } from "@utils/getContent"
-
-const missiveEntries = await getMissives()
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Prose from "@components/common/Prose.astro";
 ---
 
-<BaseLayout title="Missives">
+<BaseLayout title="Compendium Notations - Test">
   <Prose>
-    <h1>Missives</h1>
-    <div class="not-prose flex flex-col gap-y-8">
-      {
-        missiveEntries.map((missiveEntry) => (
-          <MissiveCard missivesEntry={missiveEntry} />
-        ))
-      }
-    </div>
+    <h2><a href="#oeuvre">Oeuvre</a></h2>
+    <p>作品集</p>
+
+    <h2><a href="/missives" class="heading-anchor">Missives</a></h2>
+    <p>作品所感</p>
+
+    <h2><a href="#about">About</a></h2>
+    <p>自己紹介</p>
+
+    <hr />
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        Compendium Notations<br />
+        総集された記譜・記録集
+      </p>
+      <p>
+        作品と所感をちょっとだけ置いとくサイトです<br />
+        楽曲を数曲アップロード（厳密にはリリース）する予定があるので<br />
+        GitHubというWeb開発プラットフォームをサイト&amp;ブログ化しました
+      </p>
+
+      <h3>KKKK</h3>
+      <p>
+        ジャズの文脈でクラシックを、クラシックの文脈でジャズを語る音楽を研究しています<br />
+        時々ポップミュージックを制作しています
+      </p>
+
+      <p>| 編曲家 | 声楽家(ソプラノ) | トラックメイカー | ジャズ音楽理論 | ゴーストライター | 吉本興業 |</p>
+    </section>
+
+    <hr />
+
+    <section id="oeuvre">
+      <h2>Oeuvre</h2>
+
+      <div class="not-prose">
+        <article class="track">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/mEVTuKA_f2s"
+              title="sequence diagram dots"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <p class="description">
+            sequence diagram dots シークエンスダイアグラムドッツ<br />
+            制作年   ：2015<br />
+            基底材   ：ロジックプロ、ソナー、ガレージバンド<br />
+            サイズ   ：1920×1080<br />
+            素材    ：CeVIO、VOCALOID<br />
+            形式    ：48kHz / 24bit<br />
+            様式    ：EDM、Funkot、POP<br />
+            仕様    ：M.M.＝163、ロ長調
+          </p>
+
+          <div class="external-links">
+            <a href="https://n0.com/a/zhxpcvfnf1ri" target="_blank" rel="noopener noreferrer">Streaming ↗</a>
+            <a href="https://open.spotify.com/intl-ja/album/4zeyWFyrgzMExJW8LMGFN1" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
+            <a href="https://music.apple.com/jp/search?term=sequence%20diagram%20dots(feat.%E3%81%95%E3%81%A8%E3%81%86%E3%81%95%E3%81%95%E3%82%89)%20%E6%B8%A1%E8%BE%BA%E3%82%A2%E3%83%AA%E3%82%B5" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>
+          </div>
+        </article>
+
+        <article class="track">
+          <h3>Nocturne for Rhodes &amp; Sampler</h3>
+          <div class="meta">2026 — Electric Piano, Vocal Chop</div>
+
+          <div class="player-box">
+            <div style="font-size: 0.875rem; color: #71717a;">Spotify / SoundCloud Player</div>
+          </div>
+
+          <p class="description">
+            ローズピアノのコード進行を軸に、自身のソプラノの断片をサンプリングして構築したインストゥルメンタル小品。
+          </p>
+        </article>
+      </div>
+    </section>
   </Prose>
 </BaseLayout>
+
+<style>
+  :global(html) {
+    scroll-behavior: smooth;
+  }
+  section {
+    scroll-margin-top: 2rem;
+  }
+  .track {
+    margin-bottom: 4.5rem;
+    padding-bottom: 3.5rem;
+    border-bottom: 1px solid #e4e4e7;
+  }
+  .track:last-child {
+    border-bottom: none;
+  }
+  .track h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem 0;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    font-size: 0.875rem;
+    color: #71717a;
+    margin-bottom: 1.5rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #f4f4f5;
+    border: 1px solid #e4e4e7;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+  }
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .player-box {
+    width: 100%;
+    height: 120px;
+    background-color: #f4f4f5;
+    border: 1px solid #e4e4e7;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+  .description {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0 0 1.25rem 0;
+  }
+  .external-links {
+    font-size: 0.85rem;
+  }
+  .external-links a {
+    color: #71717a;
+    text-decoration: none;
+    margin-right: 1rem;
+  }
+  .external-links a:hover {
+    color: #18181b;
+    text-decoration: underline;
+  }
+</style>
