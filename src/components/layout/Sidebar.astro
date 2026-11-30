@@ -3,6 +3,12 @@ import { config } from "@parseConfig"
 
 const navMenu = config.navigation
 
+const subLabels: Record<string, string> = {
+  About: "自己紹介",
+  Oeuvre: "作品集",
+  Missives: "作品所感",
+}
+
 const currentPath = Astro.url.pathname
 const isActive = (href: string) =>
   href === "/" ? currentPath === "/" : currentPath.startsWith(href)
@@ -10,23 +16,30 @@ const isActive = (href: string) =>
 
 <aside class="">
   <nav
-    class="flex flex-wrap items-center gap-x-6 gap-y-1 border-b border-border/50 py-4 md:mt-16 md:h-fit md:flex-col md:items-end md:border-r md:border-b-0 md:py-0 md:pr-8"
+    class="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-border/50 py-4 md:mt-16 md:h-fit md:flex-col md:items-end md:gap-y-2.5 md:border-r md:border-b-0 md:py-0 md:pr-8"
   >
     {
       navMenu.map((nav) => (
-        <a
-          href={nav.href}
-          class:list={[
-            "py-0.5 text-muted-foreground transition-colors duration-200 ease-out hover:text-foreground",
-            isActive(nav.href) &&
-              "font-medium text-foreground! underline decoration-muted-foreground/50 underline-offset-2 hover:decoration-muted-foreground",
-          ]}
-        >
-          {nav.label}
-        </a>
+        <div class="flex flex-col items-start md:items-end">
+          <a
+            href={nav.href}
+            class:list={[
+              "py-0.5 text-muted-foreground transition-colors duration-200 ease-out hover:text-foreground",
+              isActive(nav.href) &&
+                "font-medium text-foreground! underline decoration-muted-foreground/50 underline-offset-2 hover:decoration-muted-foreground",
+            ]}
+          >
+            {nav.label}
+          </a>
+          {subLabels[nav.label] && (
+            <span class="whitespace-nowrap text-xs opacity-75 text-muted-foreground md:text-right">
+              {subLabels[nav.label]}
+            </span>
+          )}
+        </div>
       ))
     }
-<a
+    <a
       href="https://github.com/odhyp/astro-sidey"
       target="_blank"
       rel="noopener noreferrer"
