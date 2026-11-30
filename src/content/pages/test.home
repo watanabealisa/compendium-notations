@@ -4,7 +4,6 @@ import Prose from "@components/common/Prose.astro";
 ---
 
 <BaseLayout title="Compendium Notations - Test">
-  <Prose><p>
         Compendium Notations<br />
         総集された記譜・記録集
       </p>
