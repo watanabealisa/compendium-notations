@@ -32,6 +32,14 @@ export const sideyConfig = {
    */
 navigation: [
   { label: "About", href: "/test" },
+  <a
+      href=""
+      target="_blank"
+      rel="noopener noreferrer"
+      class="md:text-right whitespace-nowrap mt-4 text-xs opacity-75 py-0.5 text-muted-foreground transition-colors duration-200 ease-out hover:text-foreground"
+    >
+      Built on Astro Sidey
+    </a>
   { label: "Oeuvre", href: "/oeuvre" },
   { label: "Missives", href: "/missives" },
 ],
