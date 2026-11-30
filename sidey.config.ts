@@ -32,14 +32,10 @@ export const sideyConfig = {
    */
 navigation: [
   { label: "About", href: "/test" },
-  <a
-      href=""
-      target="_blank"
-      rel="noopener noreferrer"
-      class="md:text-right whitespace-nowrap mt-4 text-xs opacity-75 py-0.5 text-muted-foreground transition-colors duration-200 ease-out hover:text-foreground"
-    >
-      Built on Astro Sidey
-    </a>
+  <div class="...（元の配置用クラス）...">
+  <p class="text-xs text-neutral-400">Built on Astro Sidey</p>
+  <p class="text-xs text-neutral-400">概要</p>
+</div>
   { label: "Oeuvre", href: "/oeuvre" },
   { label: "Missives", href: "/missives" },
 ],
