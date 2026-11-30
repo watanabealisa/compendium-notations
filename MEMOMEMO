@@ -18,3 +18,20 @@ src/components/layout/Sidebar.astro
 sidey.config.ts
 サイドバー編集画面
 左側のメニュー項目（Home / Oeuvre / Missives / About）の本体です。
+
+sequence diagram dots シークエンスダイアグラムドッツ
+制作年 ：2015
+基底材 ：ロジックプロ、ソナー、ガレージバンド
+サイズ ：1920×1080
+素材  ：CeVIO、VOCALOID
+形式  ：48kHz / 24bit
+様式  ：EDM、Funkot、POP
+仕様  ：M.M.＝163、ロ長調
+
+Year: 2015 / Medium: Logic Pro, SONAR, GarageBand / Size: 1920×1080 / Material: CeVIO, VOCALOID / Format: 48kHz / 24bit / Style: EDM, Funkot, POP / Spec: M.M.=163, B major
+
+
+Home / About	トップページ（home.mdx）内に統合	そのまま維持（サイトの核・名刺代わり）	日英の同時併記
+Oeuvre	トップページ内に掲載	曲が3曲になった時点で /oeuvre へ独立	日英の同時併記（図録キャプション形式）
+Missives	すでに /missives として独立	そのまま運用	記事・内容に応じて日英それぞれで作成
+Editions（無在庫販売）	まだ非表示（構想段階）	デザイン確定後に立ち上げ	まずは日本語サイトのみで展開（視聴者の反応・居住地を見て判断）
