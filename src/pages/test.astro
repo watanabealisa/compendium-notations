@@ -1,1 +1,22 @@
 
+---
+import BaseLayout from "@layouts/BaseLayout.astro"
+import Prose from "@components/common/Prose.astro"
+import MissiveCard from "@components/section/missives/MissiveCard.astro"
+import { getMissives } from "@utils/getContent"
+
+const missiveEntries = await getMissives()
+---
+
+<BaseLayout title="Missives">
+  <Prose>
+    <h1>Missives</h1>
+    <div class="not-prose flex flex-col gap-y-8">
+      {
+        missiveEntries.map((missiveEntry) => (
+          <MissiveCard missivesEntry={missiveEntry} />
+        ))
+      }
+    </div>
+  </Prose>
+</BaseLayout>
