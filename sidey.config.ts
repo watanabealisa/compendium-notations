@@ -31,7 +31,7 @@ export const sideyConfig = {
    * You can add, reorder, or remove objects here to update your site's structure.
    */
 navigation: [
-  { label: "Root", href: "/test" },
+  { label: "Root", href: "/root" },
   { label: "Oeuvre", href: "/oeuvre" },
   { label: "Missives", href: "/missives" },
 ],
