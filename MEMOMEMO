@@ -5,7 +5,7 @@ src/pages/oeuvre/index.astro
 oeuvreに書かれる内容の作品データとか編集画面
 
 src/content/pages
-home.mdx　home画面の内容編集
+root.mdx　Root画面の内容編集
 about.mdx　about画面の内容編集
 
 
