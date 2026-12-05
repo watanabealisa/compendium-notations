@@ -14,6 +14,7 @@ Ruins Where Quintessence Remains.mdx
 sequence diagram dots.mdx
 
 src/components/layout/Sidebar.astro
+サイドバーの小さい文章書けます
 
 sidey.config.ts
 サイドバー編集画面
