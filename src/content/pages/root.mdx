@@ -51,7 +51,7 @@ title: Compendium Notations
           <p class="description">
             sequence diagram dots シークエンスダイアグラムドッツ
           </p>
-<div className="description" style={{ display: 'grid', gridTemplateColumns: 'auto auto 1fr', columnGap: '0.75em', rowGap: '0.2em' }}>
+<div class="description spec-grid">
   <span>制作年</span><span>：</span><span>2015</span>
   <span>基底材</span><span>：</span><span>ロジックプロ、ソナー、ガレージバンド</span>
   <span>サイズ</span><span>：</span><span>1920×1080</span>
@@ -61,7 +61,7 @@ title: Compendium Notations
   <span>仕様</span><span>：</span><span>M.M.＝163、ロ長調</span>
 </div>
 
-<div className="description" style={{ display: 'grid', gridTemplateColumns: 'auto auto 1fr', columnGap: '0.75em', rowGap: '0.2em' }}>
+<div class="description spec-grid">
   <span>Year</span><span>：</span><span>2015</span>
   <span>Support</span><span>：</span><span>Logic Pro, SONAR, and GarageBand</span>
   <span>Dimensions</span><span>：</span><span>1920×1080</span>
@@ -217,5 +217,11 @@ title: Compendium Notations
   .icon-btn.line { color: #00c300; }
   .icon-btn.amazon { color: #25d1da; }
   .icon-btn.awa { color: #6366f1; }
+.spec-grid {
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    column-gap: 0.75em;
+    row-gap: 0.2em;
+  }
 `}
 </style>
