@@ -42,20 +42,14 @@
     font-family: var(--font-sans);
     line-height: 1.75;
   }
-h1, h2, h3, h4,
+
+  h1, h2, h3, h4,
   .prose,
   .prose h1, .prose h2, .prose h3, .prose h4,
   article p,
   article li,
   .description {
     font-family: var(--font-sans);
-  }
-  
-  /* 記事内の段落や説明文（日本語）だけを少し小さくする設定 */
-  article p, 
-  article li, 
-  .description {
-  ;
   }
 
   a {
@@ -80,16 +74,18 @@ h1, h2, h3, h4,
     text-decoration-thickness: 1px;
     text-underline-offset: 3px;
   }
-  .streaming-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-}
 
-.streaming-row a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  line-height: 0;
+  .streaming-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .streaming-row a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+  }
 }
