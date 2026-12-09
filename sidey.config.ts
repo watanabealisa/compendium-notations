@@ -32,7 +32,7 @@ export const sideyConfig = {
    */
 navigation: [
   { label: "Root", href: "/root" },
-  { label: "Oeuvre", href: "/oeuvre" },
+{ label: "Oeuvre", href: "/root#oeuvre" },
   { label: "Missives", href: "/missives" },
 ],
 }
